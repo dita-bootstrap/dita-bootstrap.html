@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@prettier/plugin-xml": "3.4.2",
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.1",
     "bootswatch": "^5.3.8",
     "lefthook": "^2.2.4",
