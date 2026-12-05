@@ -17,7 +17,7 @@
       <keywords>
         <indexterm>RTL</indexterm>
         <indexterm><parmname>--bidi.include</parmname></indexterm>
-        <indexterm><parmname>--defaultLanguage</parmname></indexterm>
+        <indexterm><parmname>--default.language</parmname></indexterm>
         <indexterm><xmlatt>xml:lang</xmlatt></indexterm>
       </keywords>
     </metadata>
@@ -26,16 +26,18 @@
     <section id="loading-the-right-to-left-stylesheet">
       <title>Enabling Right-to-Left support</title>
       <p>The Bootstrap stylesheet supports both left-to-right and right-to-left layouts. Right-to-left processing is
-        enabled automatically if the <parmname>--defaultLanguage</parmname> is set to an RTL language. Alternatively, you
-        can manually enable it using the <parmname>--bidi.include</parmname> parameter: </p>
+        enabled automatically if the <parmname>--default.language</parmname> parameter is set to an RTL language:</p>
       <codeblock dir="ltr" outputclass="language-bash small"><cmdname>dita</cmdname> <parmname
         >--input</parmname>=<filepath>path/to/your.ditamap</filepath> \
      <parmname>--format</parmname>=<option>html5-bootstrap</option> \
-     <parmname>--bidi.include</parmname>=<option>yes</option></codeblock>
+     <parmname>--default.language</parmname>=<option>ar-eg</option></codeblock>
+      <p>If the default language is left-to-right, but some topics are right-to-left, add
+          <parmname>--bidi.include</parmname>=<option>yes</option> to keep the overall layout left-to-right and render
+        code correctly within those topics.</p>
     </section>
     <section id="using-ltr-and-rtl-languages-in-the-same-topic">
       <title>Using LTR and RTL languages in the same topic</title>
-      <p>The overall layout is always defined by the <parmname>--defaultLanguage</parmname> parameter.</p>
+      <p>The overall layout is always defined by the <parmname>--default.language</parmname> parameter.</p>
       <p>To render an article as RTL across the page, set the <xmlelement>topic xml:lang=".."</xmlelement> to an RTL
         language.</p>
       <codeblock dir="ltr" outputclass="language-xml small"><coderef href="code/rtl/mixed-direction.xml"/></codeblock>
