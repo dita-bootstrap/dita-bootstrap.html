@@ -125,6 +125,13 @@
   border-left: 0;
 }
 
+.note[class*='theme-'] {
+  --note-bar-light: color-mix(in srgb, #000 60%, var(--bs-theme-base));
+  --note-bar-dark: color-mix(in srgb, #fff 40%, var(--bs-theme-base));
+
+  border-inline-start-color: light-dark(var(--note-bar-light), var(--note-bar-dark));
+}
+
 .note.theme-contrast {
   border-inline-start-color: color-mix(in srgb, #000 40%, var(--bs-theme-bg));
 }
