@@ -153,7 +153,7 @@
         </xsl:variable>
         <xsl:attribute
           name="class"
-          select="concat('navbar lg:navbar-expand bd-navbar border-bottom border-inverse border-20 sticky-top ', $header-theme-classes)"
+          select="concat('navbar lg:navbar-expand bd-navbar border-bottom border-inverse border-opacity-20 sticky-top ', $header-theme-classes)"
         />
         <!-- ↑ End customization · Continue with DITA-OT defaults ↓ -->
         <xsl:sequence select="$header-content"/>

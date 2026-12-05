@@ -24,11 +24,10 @@
   </prolog>
   <body outputclass="language-markup">
     <section id="loading-the-right-to-left-stylesheet">
-      <title>Loading the Right-to-Left stylesheet</title>
-      <p>By default the Bootstrap plugin loads standard left-to-right CSS. To enable support for right-to-left
-        languages, DITA-OT must load the RTL version of the Bootstrap CSS. This is done automatically if the
-          <parmname>--defaultLanguage</parmname> is set to an RTL language. Alternatively, you can manually enable RTL
-        support using the <parmname>--bidi.include</parmname> parameter: </p>
+      <title>Enabling Right-to-Left support</title>
+      <p>The Bootstrap stylesheet supports both left-to-right and right-to-left layouts. Right-to-left processing is
+        enabled automatically if the <parmname>--defaultLanguage</parmname> is set to an RTL language. Alternatively, you
+        can manually enable it using the <parmname>--bidi.include</parmname> parameter: </p>
       <codeblock dir="ltr" outputclass="language-bash small"><cmdname>dita</cmdname> <parmname
         >--input</parmname>=<filepath>path/to/your.ditamap</filepath> \
      <parmname>--format</parmname>=<option>html5-bootstrap</option> \

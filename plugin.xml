@@ -62,7 +62,7 @@
     />
     <param
       name="bidi.include"
-      desc="Specifies whether to include bidirectional CSS"
+      desc="Specifies whether to enable bidirectional (RTL) processing"
       type="enum"
     >
       <val default="true">yes</val>

@@ -273,23 +273,17 @@
     <property name="dark.mode.include" value="yes"/>
     <property name="dita-bootstrap.css.add" value="yes"/>
 
-    <!--
-      Load alternate Bootstrap CSS for RTL languages such as Arabic,
-      Farsi, Urdu etc. Load standard Bootstrap CSS for LTR languages like English
-    -->
+    <!-- Enable bidirectional processing for RTL languages such as Arabic, Farsi, Urdu etc. -->
     <condition property="bidi.include" value="yes" else="no">
       <matches
         string="${default.language}"
         pattern="((ar|arc|bcc|bqi|ckb|dv|fa|glk|he|lrc|mzn|pnb|ps|sd|ug|ur|yi)(\-|$))"
       />
     </condition>
-    <condition
-      property="args.hdf"
-      value="${dita.plugin.org.dita-bootstrap.html.dir}/includes/bootstrap.hdf.rtl.xml"
-      else="${dita.plugin.org.dita-bootstrap.html.dir}/includes/bootstrap.hdf.xml"
-    >
-      <equals arg1="${bidi.include}" arg2="yes"/>
-    </condition>
+    <property
+      name="args.hdf"
+      value="${dita.plugin.org.dita-bootstrap.html.dir}/includes/bootstrap.hdf.xml"
+    />
 
     <!-- Add included javascript functions if required -->
     <condition property="bootstrap.copy.popover">
@@ -302,13 +296,6 @@
 
   <target name="bootstrap.theme.init" if="bootstrap.theme">
     <!-- Generate a custom theme based on a hdr template -->
-
-    <condition property="bootstrap.rtl" value=".rtl." else=".">
-      <matches
-        string="${default.language}"
-        pattern="((ar|arc|bcc|bqi|ckb|dv|fa|glk|he|lrc|mzn|pnb|ps|sd|ug|ur|yi)(\-|$))"
-      />
-    </condition>
 
     <tempfile
       property="bootstrap.theme.file"
@@ -349,7 +336,7 @@
     <replace
       file="${bootstrap.theme.file}"
       token="@@theme@@"
-      value="${bootstrap.theme}/bootstrap${bootstrap.rtl}min.css "
+      value="${bootstrap.theme}/bootstrap.min.css"
     />
     <property name="args.hdf" value="${bootstrap.theme.file}"/>
     <property
