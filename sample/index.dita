@@ -398,6 +398,17 @@
                 ><option>yeti</option></xref>
               </div>
             </div>
+            <div outputclass="col-4">
+              <div outputclass="card w-100">
+                <image outputclass="card-img-top" scope="external" href="https://bootswatch.com/zephyr/thumbnail.png"/>
+                <xref
+                  outputclass="text-center w-100 link stretched-link text-decoration-none"
+                  href="https://bootswatch.com/zephyr/"
+                  format="html"
+                  scope="external"
+                ><option>zephyr</option></xref>
+              </div>
+            </div>
           </div>
         </li>
       </ol>
